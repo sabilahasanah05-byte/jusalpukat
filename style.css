@@ -1,0 +1,106 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background: linear-gradient(135deg, #a8e6a1, #32c766);
+    color: #333;
+}
+
+/* HEADER */
+header {
+    text-align: center;
+    padding: 25px 10px;
+    color: #41815e;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+header p {
+    margin-top: 5px;
+    font-size: 18px;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 750px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* PRODUK */
+.produk {
+    background: rgba(44, 197, 115, 0.9);
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.produk img {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.produk h2 {
+    margin-top: 15px;
+    font-size: 26px;
+}
+
+.produk p {
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* BUTTON AREA */
+.btn-area {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 22px;
+    margin: 10px;
+    background: #2e7d32;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    background: #1b5e20;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    background: rgba(255,255,255,0.8);
+    padding: 15px;
+    margin-top: 30px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 26px;
+    }
+
+    .btn {
+        width: 80%;
+    }
+}
